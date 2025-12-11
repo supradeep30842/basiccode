@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Janmat Bharat</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Candidate Management -->
+    <section id="candidates">
+      <h2>Manage Candidates</h2>
+      <form>
+        <label for="candidate-name">Candidate Name:</label>
+        <input type="text" id="candidate-name" name="candidate-name" required>
+        <button type="submit">Add Candidate</button>
+      </form>
+      <ul>
+        <li>Candidate 1 <button>Remove</button></li>
+        <li>Candidate 2 <button>Remove</button></li>
+        <li>Candidate 3 <button>Remove</button></li>
+      </ul>
+    </section>
+
+    <!-- Vote Monitoring -->
+    <section id="monitor">
+      <h2>Monitor Votes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Candidate</th>
+            <th>Votes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Candidate 1</td>
+            <td>120</td>
+          </tr>
+          <tr>
+            <td>Candidate 2</td>
+            <td>95</td>
+          </tr>
+          <tr>
+            <td>Candidate 3</td>
+            <td>80</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Publish Results -->
+    <section id="publish">
+      <h2>Publish Results</h2>
+      <button>Publish Final Results</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Janmat Bharat</p>
+  </footer>
+</body>
+</html>
