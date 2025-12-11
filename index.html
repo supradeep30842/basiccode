@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Janmat Bharat</title>
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Welcome to Janmat Bharat</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#vote">Vote</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section id="home">
+      <h2>Empowering Democracy</h2>
+      <p>This portal allows citizens to cast their votes securely and transparently.</p>
+    </section>
+
+    <section id="vote">
+      <h2>Cast Your Vote</h2>
+      <form>
+        <label for="voter-id">Voter ID:</label>
+        <input type="text" id="voter-id" name="voter-id" required>
+
+        <label for="candidate">Choose Candidate:</label>
+        <select id="candidate" name="candidate" required>
+          <option value="">--Select--</option>
+          <option value="candidate1">Candidate 1</option>
+          <option value="candidate2">Candidate 2</option>
+          <option value="candidate3">Candidate 3</option>
+        </select>
+
+        <button type="submit">Submit Vote</button>
+      </form>
+    </section>
+
+    <section id="results">
+      <h2>Live Results</h2>
+      <p>Results will be displayed here after voting closes.</p>
+    </section>
+
+    <section id="about">
+      <h2>About Janmat Bharat</h2>
+      <p>Janmat Bharat is a transparent, visually rich voting portal designed to strengthen democracy in India.</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Janmat Bharat. All rights reserved.</p>
+  </footer>
+</body>
+</html>
